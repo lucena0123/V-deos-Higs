@@ -4,8 +4,8 @@
       "command": "npx",
       "args": ["-y", "higgsfield-mcp"],
       "env": {
-        "HF_API_KEY": "${HF_API_KEY}",
-        "HF_SECRET": "${HF_SECRET}"
+        "HF_API_KEY": "f40540a5-8dfa-4265-a51c-c0040e66e3cd",
+        "HF_SECRET": "eb06dd94cf170e6485612f2524e6d85bac76b4dd08638edb46b7ff26ec2712bf"
       }
     }
   }
